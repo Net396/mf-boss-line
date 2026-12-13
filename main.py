@@ -7,7 +7,7 @@ import os
 
 TEXT = (
     "Per my last email: your 6 p.m. Friday 'quick question' took my "
-    "whole weekend, so I'm returning it unopened, along with the "
+    "entire weekend, so I'm returning it unopened, along with the "
     "meeting that could have been this message."
 )
 
